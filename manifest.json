@@ -1,0 +1,11 @@
+{
+    "name": "mda91",
+    "description": "MDA91 (Mildain Digital Agency India) is a responsible full-service website designing, website development, digital marketing, mobile application development, and other software development provider company, established in the year 2013, that has expertise in entire aspects of digital transformation.",
+    "start_url": "/",
+    "lang": "en-US",
+    "theme_color": "#0B2D5D",
+    "display": "standalone",
+    "icons": [{
+        "src": "https://mda91.com/static/images/common/favicon.png"
+    }]
+}

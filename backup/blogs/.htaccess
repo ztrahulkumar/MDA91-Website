@@ -1,0 +1,7 @@
+<IfModule mod_rewrite.c>
+	Options +FollowSymLinks -MultiViews
+	RewriteEngine On
+	RewriteBase /blogs/
+	RewriteRule ^([A-Za-z0-9-]+)/?$  index.php?slug=$1    [NC,L]
+</IfModule>
+
